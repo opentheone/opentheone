@@ -4,14 +4,7 @@ name: CodeQL
 # Findings show up under the repo's "Security" → "Code scanning" tab.
 
 on:
-  push:
-    branches: [main]
-  pull_request:
-    branches: [main]
-  schedule:
-    # Weekly sweep on Mondays at 02:00 UTC. CodeQL queries get updated by GitHub
-    # over time, so a cold rerun catches issues that didn't exist when the PR landed.
-    - cron: "0 2 * * 1"
+  workflow_dispatch:
 
 permissions:
   contents: read

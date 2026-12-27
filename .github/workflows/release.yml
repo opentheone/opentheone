@@ -12,9 +12,7 @@ name: Release
 # more minutes of CI but it always works.
 
 on:
-  push:
-    tags:
-      - "v*"
+  workflow_dispatch:
 
 permissions:
   contents: write
